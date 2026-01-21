@@ -19,7 +19,7 @@ platform-posix/
 ├── makefile
 └── README.md
 
-## POSIX TCP Client Example
+## POSIX TCP Client Example (client.c):
 
 ### Purpose
 Demonstrates how to:
@@ -35,5 +35,26 @@ Demonstrates how to:
 4. Send HTTP request
 5. Receive response
 6. Close socket
+
+## POSIX DNS Resolution Utility (get-ip.c):
+
+### Purpose
+Command-line utility to resolve a hostname into IPv4 addresses using getaddrinfo()
+
+## Why this exists
+- Demonstrates modern DNS resolution
+- Shows linked-list iteration of addrinfo results
+- Introduces non-blocking connect with timeout
+
+## Concepts Demonstrated
+- getaddrinfo()
+- inet_ntop()
+- non-blocking sockets
+- poll()
+
+
+
+
+
 
 
