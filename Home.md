@@ -12,18 +12,6 @@ This wiki serves the purpose of providing documentation for the polysocket API.
 ## Overview: 
 polysocket is a cross-platform socket library allowing TCP client/ server implementations for POSIX and Windows platforms.
 
-## Repository Layout
-
-/ examples
-  / platform-posix
-    / client
-    / server
-  / platform-windows
-    / client
-    / server
-/ bin
-/ wiki
-
 
 
 
