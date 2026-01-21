@@ -18,3 +18,22 @@ platform-posix/
 ├── server/
 ├── makefile
 └── README.md
+
+## POSIX TCP Client Example
+
+### Purpose
+Demonstrates how to:
+- Create a TCP socket
+- Connect to a remote HTTP server
+- Send an HTTP/1.1 request
+- Receive and print the response
+
+### High-level Flow
+1. Convert IPv4 string → network address
+2. Create TCP socket
+3. Connect to remote server
+4. Send HTTP request
+5. Receive response
+6. Close socket
+
+
