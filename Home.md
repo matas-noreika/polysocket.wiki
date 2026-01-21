@@ -18,7 +18,6 @@ Polysocket is a cross-platform socket library allowing TCP client/ server implem
     alt="Polysocket – Cross-platform TCP architecture"
     width="700"
   />
-  <p><em>Figure 1: Abstract overview of polysocket cross-platform TCP communication</em></p>
 </div>
 
 
