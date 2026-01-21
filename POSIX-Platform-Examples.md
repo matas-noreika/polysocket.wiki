@@ -29,7 +29,7 @@ Demonstrates how to:
 - Receive and print the response
 
 ### High-level Flow
-1. Convert IPv4 string → network address
+1. Convert IPv4 string to network address
 2. Create TCP socket
 3. Connect to remote server
 4. Send HTTP request
