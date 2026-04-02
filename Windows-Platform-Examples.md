@@ -1,5 +1,4 @@
 ## Supported Systems
-- Windows
 - Windows 10 or newer
 - Other Windows systems with Winsock 2 support
 
