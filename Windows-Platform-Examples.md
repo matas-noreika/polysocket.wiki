@@ -1,6 +1,6 @@
-Windows Platform Examples
+## Windows Platform Examples
 
-Why Windows is Different
+## Why Windows is Different
 Windows socket programming uses Winsock rather than the standard POSIX socket API.
 
 Windows sockets require:
@@ -18,7 +18,7 @@ Supported Systems
 - Windows systems with MinGW/MSYS2 or another GCC-based toolchain
 - Other Windows C development environments supporting Winsock
 
-Windows TCP Client Example (client.c)
+## Windows TCP Client Example (client.c)
 
 Purpose:
 Demonstrates how to:
@@ -50,7 +50,7 @@ Functions:
 - inet_addr()
 - WSAGetLastError()
 
-Windows TCP Server Example (server.c)
+## Windows TCP Server Example (server.c)
 
 Purpose:
 Demonstrates how to:
@@ -88,7 +88,7 @@ Functions:
 - INADDR_ANY
 - WSAGetLastError()
 
-Notes
+## Notes
 - The client and server must use the same port number in order to communicate.
 - For local testing, the client can connect to 127.0.0.1.
 - The example server is a simple TCP message server, not a full HTTP server.
