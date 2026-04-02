@@ -1,4 +1,7 @@
-## Windows Platform Examples
+## Supported Systems
+- Windows
+- Windows 10 or newer
+- Other Windows systems with Winsock 2 support
 
 ## Why Windows is Different
 Windows socket programming uses Winsock rather than the standard POSIX socket API.
