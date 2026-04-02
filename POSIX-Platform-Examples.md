@@ -11,14 +11,6 @@ Tools useful for debugging:
 - netcat
 - tcpdump
 
-## Directory Structure
-
-platform-posix/
-├── client/
-├── server/
-├── makefile
-└── README.md
-
 ## POSIX TCP Client Example (client.c):
 
 ### Purpose
