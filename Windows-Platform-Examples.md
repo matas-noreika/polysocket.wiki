@@ -1,6 +1,6 @@
 ## Supported Systems
 - Windows 10 or newer
-- Other Windows systems with Winsock 2 support
+- Other Windows systems with Winsock 2 or support like Windows 98 with ws2_32.dll
 
 ## Why Windows is Different
 Windows socket programming uses Winsock rather than the standard POSIX socket API.
